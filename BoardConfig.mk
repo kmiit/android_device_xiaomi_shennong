@@ -17,6 +17,9 @@ BOARD_SUPER_PARTITION_SIZE := 8321499136
 # Include the common OEM chipset BoardConfig.
 include device/xiaomi/sm8650-common/BoardConfigCommon.mk
 
+# Properties
+TARGET_ODM_PROP += $(DEVICE_PATH)/configs/properties/odm.prop
+
 BOARD_VENDOR_KERNEL_MODULES_LOAD += \
 	cs35l43_dlkm.ko \
 	goodix_fod.ko \
