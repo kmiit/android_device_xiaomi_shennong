@@ -11,6 +11,11 @@ PRODUCT_AAPT_PREF_CONFIG := xxxhdpi
 TARGET_SCREEN_HEIGHT := 3200
 TARGET_SCREEN_WIDTH := 1440
 
+# Overlays
+PRODUCT_PACKAGES += \
+    FrameworksResShennong \
+    SystemUIResShennong
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
