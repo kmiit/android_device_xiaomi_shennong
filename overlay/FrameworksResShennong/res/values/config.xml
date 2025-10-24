@@ -4,5 +4,5 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="config_mainBuiltInDisplayCutout" translatable="false">M 0,0 H -42 V 147 H 42 V 0 H 0 Z</string>
+    <string name="config_mainBuiltInDisplayCutout" translatable="false">M 0,0 H -42 V 168 H 42 V 0 H 0 Z</string>
 </resources>
