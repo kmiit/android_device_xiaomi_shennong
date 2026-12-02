@@ -14,6 +14,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
+    'vendor/xiaomi/sm8650-common',
 ]
 
 blob_fixups: blob_fixups_user_type = {
