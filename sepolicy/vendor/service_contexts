@@ -1,0 +1,2 @@
+android.hardware.camera.provider.ICameraProvider/external/0    u:object_r:hal_camera_service:s0
+vendor.xiaomi.hardware.fx.tunnel.IMiFxTunnel/default                    u:object_r:vendor_hal_fingerprint_service_xiaomi:s0

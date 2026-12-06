@@ -136,14 +136,12 @@ vendor/etc/models/acd/environment.eai
 vendor/etc/models/acd/event.eai
 vendor/etc/models/acd/music.eai
 vendor/etc/models/acd/speech.eai
-vendor/lib64/libVoiceSdk.so
 vendor/lib64/libcapiv2svacnnvendor.so
 vendor/lib64/libcapiv2svarnnvendor.so
 vendor/lib64/libcapiv2udk7vendor.so
 vendor/lib64/libcapiv2uvvendor.so
 vendor/lib64/libdlbpreg.so
 vendor/lib64/libmis6.so
-vendor/lib64/libmisight.so
 vendor/lib64/libmisfpsop.so
 vendor/lib64/libmisops.so
 vendor/lib64/libmisoundfx_ext.so
@@ -151,18 +149,15 @@ vendor/lib64/libmisoundsa.so
 vendor/lib64/libmisoundsa_fx.so
 vendor/lib64/libmispowerop.so
 vendor/lib64/libmisr.so
-vendor/lib64/libpal_net_if.so
 vendor/lib64/libqtigefar.so
 vendor/lib64/libresampler.so
 vendor/lib64/libswspatializer_ext.so
-vendor/lib64/libtensorflowlite_c.so
-vendor/lib64/libxlog.so
 
 # Audio (Config)
 odm/etc/audio/sku_pineapple/audio_effects.xml
 odm/etc/audio/sku_pineapple/mixer_paths_pineapple_mtp.xml
-odm/etc/audio/sku_pineapple_qssi/audio_effects.xml
-odm/etc/audio/sku_pineapple_qssi/audio_policy_configuration.xml
+odm/etc/audio/sku_pineapple_qssi/audio_effects.xml;SYMLINK=odm/etc/audio_effects.xml
+odm/etc/audio/sku_pineapple_qssi/audio_policy_configuration.xml;SYMLINK=odm/etc/audio_policy_configuration.xml
 odm/etc/usecaseKvManager.xml
 vendor/etc/audio_policy_volumes.xml
 vendor/etc/batching.conf
@@ -1228,16 +1223,16 @@ odm/lib64/libaidenoiserv2.so
 odm/lib64/libailab_rawhdr.so
 odm/lib64/libalAI_Seg_CFR.so
 odm/lib64/libalAI_Seg.so
-odm/lib64/libalAILDC.so;DISABLE_CHECKELF
+odm/lib64/libalAILDC.so
 odm/lib64/libalCFR.so
-odm/lib64/libalLDC.so;DISABLE_CHECKELF
+odm/lib64/libalLDC.so
 odm/lib64/libalNN_engine.so
 odm/lib64/libalNN_gpu.so
 odm/lib64/libalNN_snpe.so;FIX_SONAME
 odm/lib64/libalNN.so
 odm/lib64/libanc_single_bokeh.so
 odm/lib64/libanc_single_rt_bokeh.so
-odm/lib64/libAncHumanVideoBokehV4.so;DISABLE_CHECKELF
+odm/lib64/libAncHumanVideoBokehV4.so
 odm/lib64/libarcsoft_beautyshot.so
 odm/lib64/libarcsoft_hdr_detection.so
 odm/lib64/libarcsoft_high_dynamic_range.so
@@ -1354,7 +1349,7 @@ odm/lib64/libmmcamera_lscv35.so
 odm/lib64/libmmcamera_mfnr.so
 odm/lib64/libmmcamera_mfnr_t4.so
 odm/lib64/libmmcamera_pdpc.so
-odm/lib64/libmorpho_ubwc.so;DISABLE_CHECKELF
+odm/lib64/libmorpho_ubwc.so
 odm/lib64/libmorpho_video_stabilizer.so
 odm/lib64/libmpbase.so
 odm/lib64/libocr_api.so
@@ -1375,7 +1370,7 @@ odm/lib64/libremosaic_wrapper.so
 odm/lib64/libremosaiclib.so
 odm/lib64/librmsclib1.so
 odm/lib64/librfs_warp.so
-odm/lib64/libsnpe_config.so;DISABLE_CHECKELF
+odm/lib64/libsnpe_config.so
 odm/lib64/libSnpeDspV66Stub.so;FIX_SONAME
 odm/lib64/libSnpeHta.so;FIX_SONAME
 odm/lib64/libSnpeHtpPrepare.so
@@ -1387,7 +1382,7 @@ odm/lib64/libSNPE.so
 odm/lib64/libsupermoon.so
 odm/lib64/libtfestriping.so
 odm/lib64/libtunningmemhook.so
-odm/lib64/libTrueSight.so;DISABLE_CHECKELF
+odm/lib64/libTrueSight.so
 odm/lib64/libubifocus.so
 odm/lib64/libvideoBokeh.so
 odm/lib64/libvideoml.so
@@ -1418,8 +1413,13 @@ vendor/lib64/libqvr_eyetracking_plugin.so
 vendor/lib64/libqvrservice_client.qti.so
 vendor/lib64/libSNPESample.so
 vendor/lib64/libtracker_6dof_impl.so
-vendor/lib64/vendor.xiaomi.hardware.aon-V1-ndk.so
-vendor/lib64/vendor.xiaomi.hardware.quickcamera-V1-ndk.so
+odm/lib64/com.xiaomi.camdfx.so
+odm/lib64/libMiPhotoFilter.so
+vendor/lib64/vendor.xiaomi.hardware.camera.injection-V1-ndk.so
+vendor/lib64/vendor.xiaomi.hardware.camera.injection-client.so
+vendor/lib64/vendor.xiaomi.hardware.camera.injection-service.so
+vendor/lib64/vendor.xiaomi.hardware.camera.synthetic-V1-ndk.so
+vendor/lib64/vendor.xiaomi.hardware.camera.synthetic-impl.so
 
 # Camera Provider External
 vendor/etc/external_camera_config.xml
@@ -1617,7 +1617,6 @@ vendor/etc/init/vendor.xiaomi.hardware.displayfeature_aidl-service.rc
 vendor/etc/vintf/manifest/vendor.xiaomi.hardware.displayfeature_aidl-service.xml
 vendor/lib64/libdisplayfeature.so
 vendor/lib64/libdisplayfeatureservice.so
-vendor/lib64/vendor.xiaomi.hardware.displayfeature_aidl-V2-ndk.so
 
 # Display HDR
 vendor/lib64/libhdr_backlight_adapter.so
@@ -1717,7 +1716,7 @@ vendor/lib64/libqc2audio_base.so
 vendor/lib64/libqc2audio_basecodec.so
 vendor/lib64/libqc2audio_core.so
 vendor/lib64/libqc2audio_hooks.so
-vendor/lib64/libqc2audio_hwaudiocodec.so;DISABLE_CHECKELF
+vendor/lib64/libqc2audio_hwaudiocodec.so
 vendor/lib64/libqc2audio_platform.so
 vendor/lib64/libqc2audio_swaudiocodec.so
 vendor/lib64/libqc2audio_utils.so
@@ -1739,8 +1738,6 @@ vendor/lib64/libqcodec2_srfilter.so
 vendor/lib64/libqcodec2_streaminteg_filter.so
 vendor/lib64/libqcodec2_utils.so
 vendor/lib64/libqcodec2_v4l2codec.so
-vendor/lib64/qti.video.utils.videobufferlayout.so
-odm/lib64/vendor.xiaomi.hardware.mediaeventgatherservice-V1-ndk.so
 
 # Media (Dolby Vision)
 odm/etc/dolby/dax-default.xml
@@ -1915,17 +1912,9 @@ vendor/etc/init/vendor.sensors.sscrpcd.rc
 vendor/etc/vintf/manifest/vendor.qti.hardware.sensorscalibrate.xml
 vendor/etc/sensors/config/chre_dynamic_sensors.json
 vendor/etc/sensors/sns_reg_config
-vendor/lib64/libqsh.so
 vendor/lib64/libsensorcal.so
-vendor/lib64/libsensorslog.so
-vendor/lib64/libsns_direct_channel_stub.so
-vendor/lib64/libsnsapi.so
-vendor/lib64/libsnsdiaglog.so
-vendor/lib64/libsnsutils.so
 vendor/lib64/libssc_default_listener.so
-vendor/lib64/sensors.qsh.so
 vendor/lib64/vendor.qti.hardware.sensorscalibrate-V1-ndk.so
-vendor/lib64/vendor.xiaomi.sensor.citsensorservice-V1-ndk.so
 
 # Thermal config
 odm/etc/thermal-4k.conf

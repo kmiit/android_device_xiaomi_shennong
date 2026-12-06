@@ -5,4 +5,7 @@
 -->
 <resources>
     <string name="config_mainBuiltInDisplayCutout" translatable="false">M 0,0 H -42 V 168 H 42 V 0 H 0 Z</string>
+    <bool name="config_supportDoubleTapWake">true</bool>
+    <string name="config_dozeDoubleTapSensorType" translatable="false">org.lineageos.sensor.double_tap</string>
+    <string name="config_dozeUdfpsLongPressSensorType" translatable="false">org.lineageos.sensor.udfps</string>
 </resources>
